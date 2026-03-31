@@ -1,0 +1,1 @@
+# AutoDeal Negotiator — src package

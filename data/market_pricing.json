@@ -1,0 +1,56 @@
+{
+  "market_data": {
+    "Honda Accord 2023": {
+      "avg_transaction_price": 33200,
+      "market_days_supply": 38,
+      "incentives_available": 1500,
+      "price_trend": "stable",
+      "competitor_prices": [32800, 33500, 33100]
+    },
+    "Toyota Camry 2023": {
+      "avg_transaction_price": 31500,
+      "market_days_supply": 22,
+      "incentives_available": 500,
+      "price_trend": "increasing",
+      "competitor_prices": [31200, 31800, 31600]
+    },
+    "Ford F-150 2022": {
+      "avg_transaction_price": 49000,
+      "market_days_supply": 45,
+      "incentives_available": 3000,
+      "price_trend": "decreasing",
+      "competitor_prices": [48500, 49500, 49200]
+    },
+    "BMW X3 2023": {
+      "avg_transaction_price": 47500,
+      "market_days_supply": 15,
+      "incentives_available": 0,
+      "price_trend": "increasing",
+      "competitor_prices": [47000, 48000, 47800]
+    },
+    "Chevrolet Equinox 2023": {
+      "avg_transaction_price": 36800,
+      "market_days_supply": 62,
+      "incentives_available": 2500,
+      "price_trend": "decreasing",
+      "competitor_prices": [36200, 37200, 36900]
+    }
+  },
+  "finance_rates": {
+    "prime_rate": 7.5,
+    "dealer_markup_typical": 1.5,
+    "manufacturer_rate_programs": {
+      "Honda": {"rate": 4.9, "term_months": 60},
+      "Toyota": {"rate": 3.9, "term_months": 72},
+      "Ford": {"rate": 5.9, "term_months": 60},
+      "BMW": {"rate": 6.9, "term_months": 60},
+      "Chevrolet": {"rate": 5.4, "term_months": 72}
+    }
+  },
+  "regional_adjustments": {
+    "Dallas": 1.02,
+    "Houston": 1.01,
+    "Austin": 1.03,
+    "San Antonio": 0.99
+  }
+}
